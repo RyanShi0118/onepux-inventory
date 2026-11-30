@@ -1,0 +1,9 @@
+# Never commit real exports or anything unpacked from one.
+*.1pux
+export.data
+export.attributes
+/files/
+
+__pycache__/
+*.pyc
+.DS_Store
